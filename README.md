@@ -56,7 +56,7 @@
 ## 📁 Project Structure
 
 ```
-ShanGroup/
+uae-shangroup/
 ├── frontend/src/
 │   ├── app/(routes)/      # Pages and URLs
 │   ├── Pages/             # Page sections and components
@@ -80,8 +80,8 @@ ShanGroup/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/ShanGroup.git
-cd ShanGroup
+git clone https://github.com/KausarShangareeva/uae-shangroup.git
+cd uae-shangroup
 ```
 
 **2. Install dependencies**
